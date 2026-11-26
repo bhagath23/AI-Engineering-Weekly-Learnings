@@ -1,0 +1,27 @@
+# AI-Engineering-Weekly-Learnings
+
+A weekly log of my journey from LLM application developer to **AI Engineer**. The goal is to understand how AI systems work internally and eventually design, evaluate and deploy real-world AI systems, not just use frameworks.
+
+## How each week works
+
+1. **Read** an engineering blog, official documentation, or research paper.
+2. **Explain** it in my own words: concept, architecture, implementation, open questions.
+3. **Review** my understanding and fix gaps before writing anything down.
+4. **Document** the result as one Markdown file per week, written for revision and interview preparation.
+
+## Weekly index
+
+| Week | Topic | Main resource |
+|------|-------|---------------|
+| [Week 01](./Week-01.md) | Agentic AI Fundamentals: workflows vs agents and the core agentic patterns | Anthropic, *Building Effective Agents* |
+
+More weeks will be added as the roadmap progresses.
+
+## Roadmap
+
+1. Agentic AI Fundamentals
+2. Agentic AI Engineering (orchestration, context engineering, guardrails, human-in-the-loop)
+3. LangGraph
+4. MCP (Model Context Protocol)
+5. AI evaluation (agents, RAG, hallucinations)
+6. Production AI engineering (FastAPI, Docker, CI/CD, cloud, monitoring)
