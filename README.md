@@ -1,6 +1,6 @@
 # AI-Engineering-Weekly-Learnings
 
-A weekly log of my journey from LLM application developer to **AI Engineer**. The goal is to understand how AI systems work internally and eventually design, evaluate and deploy real-world AI systems, not just use frameworks.
+A weekly log of my journey from LLM application developer to **AI / GenAI Engineer**. The goal is to understand how AI systems work internally and eventually design, evaluate and deploy real-world AI systems, not just use frameworks.
 
 ## How each week works
 
@@ -14,6 +14,7 @@ A weekly log of my journey from LLM application developer to **AI Engineer**. Th
 | Week | Topic | Main resource |
 |------|-------|---------------|
 | [Week 01](./Week-01.md) | Agentic AI Fundamentals: workflows vs agents and the core agentic patterns | Anthropic, *Building Effective Agents* |
+| [Week 02](./Week-02.md) | ReAct: combining reasoning and acting in language models | Google Research, *ReAct: Synergizing Reasoning and Acting in Language Models* |
 
 More weeks will be added as the roadmap progresses.
 
