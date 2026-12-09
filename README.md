@@ -11,10 +11,11 @@ A weekly log of my journey from LLM application developer to **AI / GenAI Engine
 
 ## Weekly index
 
-| Week | Topic | Main resource |
-|------|-------|---------------|
-| [Week 01](./Week-01.md) | Agentic AI Fundamentals: workflows vs agents and the core agentic patterns | Anthropic, *Building Effective Agents* |
-| [Week 02](./Week-02.md) | ReAct: combining reasoning and acting in language models | Google Research, *ReAct: Synergizing Reasoning and Acting in Language Models* |
+| Week | Topic | Main resource | Source link |
+|------|-------|---------------|-------------|
+| [Week 01](./Week-01.md) | Agentic AI Fundamentals: workflows vs agents and the core agentic patterns | Anthropic, *Building Effective Agents* | [Read](https://www.anthropic.com/engineering/building-effective-agents) |
+| [Week 02](./Week-02.md) | ReAct: combining reasoning and acting in language models | Google Research, *ReAct: Synergizing Reasoning and Acting in Language Models* | [Read](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/) |
+| [Week 03](./Week-03.md) | LLM-powered agents: planning, memory and tool use | Lilian Weng, *LLM Powered Autonomous Agents* | [Read](https://lilianweng.github.io/posts/2023-06-23-agent/) |
 
 More weeks will be added as the roadmap progresses.
 
